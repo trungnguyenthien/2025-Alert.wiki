@@ -3,15 +3,15 @@ Khi nhắc đến mô hình ngôn ngữ, trí tuệ nhân tạo, người VN s�
 Để sử dụng các công cụ AI hiệu quả, chúng ta cần xác định ưu nhược các công cụ AI. Dưới đây là các công cụ AI với từng mục đích sử dụng khác nhau.
 
 1. **ChatGPT**:  
-   - **Phù hợp cho**: Hỗ trợ nghiên cứu đa ngành, sáng tạo nội dung, giải thích thuật toán, hoặc học tập.  
+   - **Phù hợp cho**: Hỗ trợ nghiên cứu đa ngành, sáng tạo nội dung, giải thích thuật toán, hoặc học tập.  Phù hợp cho các câu hỏi như: "Hãy liệt kê các phương pháp, công cụ, giải pháp,...". Đặc biệt về dịch thuật, do có nền tảng kiến thức đa dạng, ChatGPT 4o cho khả năng dịch theo ngữ cảnh chính xác hơn hẳn so với các công cụ khác.
    - **Không phù hợp cho**: Tìm kiếm thông tin thời gian thực hoặc code chuyên sâu.
 
 2. **Perplexity.ai**:  
-   - **Phù hợp cho**: Tìm kiếm thông tin thời sự, nghiên cứu có trích dẫn, hoặc thu thập dữ liệu từ nhiều nguồn.  
+   - **Phù hợp cho**: Tìm kiếm thông tin thời sự, nghiên cứu có trích dẫn, hoặc thu thập dữ liệu từ nhiều nguồn. Phù hợp cho việc đào sâu, chi tiết các vấn đề, vì các câu trả lời của công cụ này luôn đi kèm trích dẫn để người xem đối chiếu. Đặc biệt, cho công cụ này có thể trả lời theo thời gian thực, với các sự kiện vừa xảy ra.
    - **Không phù hợp cho**: Các yêu cầu sáng tạo hoặc hội thoại tự nhiên.
 
 3. **Claude.ai**:  
-   - **Phù hợp cho**: Xử lý văn bản dài, phân tích dữ liệu lớn, hoặc tương tác ngữ cảnh phức tạp.  
+   - **Phù hợp cho**: Xử lý văn bản dài, phân tích dữ liệu lớn, hoặc tương tác ngữ cảnh phức tạp. Đặc biệt Claude cho người dùng các câu trả lời nặng về việc giải thích. Claude còn là công cụ AI cho ta cảm giác như đang nói chuyện với một con người thật hơn là một Chat Bot. 
    - **Không phù hợp cho**: Sáng tạo nội dung hoặc hỗ trợ lập trình.
 
 4. **GitHub Copilot**:  
