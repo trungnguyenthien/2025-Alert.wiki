@@ -5,6 +5,8 @@ Dưới đây là danh sách các loại cảm biến (sensor) mà cả **iOS** 
 # **1. Gia tốc kế (Accelerometer)**
 Cảm biến gia tốc (Accelerometer) là một thiết bị điện tử dùng để đo lường gia tốc, tức là sự thay đổi về tốc độ hoặc hướng chuyển động của một vật thể. Cảm biến này có khả năng phát hiện các chuyển động như lắc, nghiêng, và xoay trong không gian ba chiều. Chúng thường được tích hợp trong các thiết bị di động như điện thoại thông minh, máy tính bảng, và nhiều thiết bị khác nhằm cải thiện trải nghiệm người dùng, chẳng hạn như tự động xoay màn hình hoặc theo dõi hoạt động thể chất[1][4][6].
 
+<details>
+  <summary>Sample code iOS/Android</summary>
 ### Sample Code
 
 #### iOS (Swift)
@@ -84,6 +86,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
 Các đoạn mã trên cho phép lập trình viên thu thập dữ liệu từ cảm biến gia tốc và hiển thị thông tin về sự chuyển động của thiết bị.
 
+</details>
+
 Citations:
 [* 1] https://happyphone.vn/tin-tuc-thong-so-ky-thuat/cam-bien-gia-toc-co-tac-dung-gi-tren-thiet-bi-oppo/
 * [2] https://vintechme.com/vi/chia-se/kien-thuc-kinh-nghiem/cam-bien-gia-toc-do-rung-dong-cau-tao-va-nguyen-ly-hoat-dong.html
@@ -106,6 +110,9 @@ Cảm biến con quay hồi chuyển được sử dụng để **đo lường v
 - **Định vị và dẫn đường**: Cung cấp dữ liệu chi tiết về hướng và góc xoay, hỗ trợ trong các ứng dụng bản đồ.
 - **Chơi game**: Tăng cường tính tương tác trong các trò chơi di động.
 - **Ổn định hình ảnh**: Giúp camera ổn định khi chụp ảnh hoặc quay video.
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Mã mẫu
 
@@ -181,6 +188,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
 Cả hai đoạn mã trên đều sử dụng cảm biến con quay hồi chuyển để lấy dữ liệu về vận tốc góc theo ba trục X, Y và Z, cho phép lập trình viên phát triển các ứng dụng tương tác với chuyển động của thiết bị.
 
+</details>
+
 Citations:
 * [1] https://didongviet.vn/dchannel/cam-bien-con-quay-hoi-chuyen-gyroscope/
 * [2] https://happyphone.vn/tin-tuc-thong-so-ky-thuat/cam-bien-con-quay-hoi-chuyen-la-gi-nhung-loi-ich-mang-lai/
@@ -195,6 +204,9 @@ Citations:
 
 # **3. Từ kế (Magnetometer)**
 Cảm biến từ kế (Magnetometer) là thiết bị dùng để đo cường độ và hướng của từ trường. Nó thường được sử dụng trong các thiết bị di động để xác định phương hướng, tương tự như một la bàn. Cảm biến này có thể hoạt động dựa trên nhiều nguyên lý khác nhau, bao gồm hiệu ứng Hall và cảm ứng điện từ, và thường được tích hợp trong các smartphone để hỗ trợ các ứng dụng định vị và điều hướng.
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Mẫu mã code
 
@@ -282,6 +294,8 @@ class MagnetometerActivity : AppCompatActivity(), SensorEventListener {
 
 Trong cả hai ví dụ trên, ứng dụng sẽ khởi động cảm biến từ kế và in ra giá trị của trường từ tính theo ba trục x, y, z. Các lập trình viên có thể sử dụng thông tin này để phát triển các ứng dụng định vị hoặc điều hướng.
 
+</details>
+
 Citations:
 * [1] https://vi.wikipedia.org/wiki/T%E1%BB%AB_k%E1%BA%BF
 * [2] https://hunonic.com/cam-bien-tu/
@@ -300,6 +314,9 @@ Ambient Light Sensor (ALS) là một cảm biến quan trọng trong các thiế
 ### Chức năng và nguyên lý hoạt động
 - **Chức năng**: ALS giúp tự động điều chỉnh độ sáng của màn hình dựa trên mức độ ánh sáng môi trường. Khi ánh sáng xung quanh mạnh, màn hình sẽ sáng hơn, và khi ánh sáng yếu, màn hình sẽ tối hơn.
 - **Nguyên lý hoạt động**: Cảm biến này hoạt động như một photodetector, phát hiện cường độ ánh sáng trong môi trường và chuyển đổi nó thành tín hiệu điện để thiết bị có thể xử lý[1][2][6].
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ### Mã mẫu cho iOS (Swift)
 Dưới đây là mã mẫu sử dụng Ambient Light Sensor trên iOS:
@@ -379,6 +396,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
 Cả hai đoạn mã trên đều cho phép lập trình viên truy cập và sử dụng thông tin từ cảm biến ánh sáng xung quanh để điều chỉnh các tính năng của ứng dụng theo điều kiện ánh sáng hiện tại.
 
+</details>
+
 Citations:
 * [1] https://www.youtube.com/watch?v=5DGuopHvZHs
 * [2] https://www.kinglumi.com/news-1754.html
@@ -403,6 +422,9 @@ Cảm biến tiệm cận được ứng dụng rộng rãi trong nhiều lĩnh 
 - Phát hiện vị trí trong các thiết bị tự động hóa công nghiệp.
 - Kiểm soát chất lỏng trong bể chứa.
 - Sử dụng trong ô tô để phát hiện chướng ngại vật.
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Sample Code
 
@@ -486,6 +508,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
 Cả hai đoạn mã trên đều cho phép lập trình viên theo dõi trạng thái của cảm biến tiệm cận và thực hiện hành động tương ứng khi có hoặc không có vật thể gần.
 
+</details>
+
 Citations:
 * [1] https://bkaii.com.vn/tin-tuc/483-cam-bien-tiem-can-la-gi-khai-niem-dac-diem-phan-loai-va-nguyen-li-hoat-dong
 * [2] https://rtc.edu.vn/cam-bien-tiem-can/
@@ -500,6 +524,9 @@ Citations:
 
 # **6. Cảm biến áp suất khí quyển (Barometer)**
 Cảm biến áp suất khí quyển, hay còn gọi là **Barometer**, là thiết bị được sử dụng để đo áp suất không khí. Nó có vai trò quan trọng trong việc dự đoán thời tiết và tính toán độ cao so với mặt đất. Cảm biến này thường được tích hợp trong nhiều smartphone, giúp cải thiện độ chính xác của các ứng dụng định vị và dự báo thời tiết[1][3][4].
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Sample Code
 
@@ -582,6 +609,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
 Cả hai đoạn mã trên cho phép lập trình viên truy cập và xử lý dữ liệu từ cảm biến Barometer trên thiết bị của họ.
 
+</details>
+
 Citations:
 * [1] http://thpt-lequydon-hcm.edu.vn/Img/file/TAI%20NGUYEN/CONGNGHE/smartphone.PDF
 * [2] https://www.phucanh.vn/tong-hop-cac-loai-cam-bien-dang-duoc-trang-bi-tren-smartphone-hien-nay.html
@@ -596,6 +625,9 @@ Citations:
 
 # **7. Microphone**
 Microphone là một thiết bị thu âm thanh, chuyển đổi sóng âm thành tín hiệu điện. Microphone được sử dụng rộng rãi trong nhiều ứng dụng, từ ghi âm âm nhạc đến hội thoại, video call và các ứng dụng giảng dạy. Trên cả hai nền tảng iOS và Android, microphone có thể được truy cập và sử dụng thông qua các API để phát triển ứng dụng.
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Sample Code
 
@@ -698,6 +730,8 @@ class MainActivity : AppCompatActivity() {
 
 Cả hai đoạn mã trên đều thiết lập một microphone để ghi âm và lưu trữ âm thanh vào tệp tin. Lưu ý rằng bạn cần cấp quyền truy cập microphone cho ứng dụng trên cả hai nền tảng.
 
+</details>
+
 Citations:
 * [1] https://hc.com.vn/ords/nnews/cach-bien-dien-thoai-thanh-micro
 * [2] https://viethungaudio.vn/bien-dien-thoai-thanh-micro-karaoke-cuc-ky-don-gian
@@ -715,6 +749,9 @@ Global Positioning System (GPS) là một hệ thống định vị toàn cầu 
 
 ### Nguyên lý hoạt động của GPS
 GPS hoạt động dựa trên việc đo thời gian tín hiệu từ các vệ tinh đến máy thu. Để xác định vị trí chính xác, máy thu cần nhận tín hiệu từ ít nhất bốn vệ tinh. Qua việc so sánh thời gian phát và nhận tín hiệu, máy thu có thể tính toán vị trí địa lý của mình với độ chính xác cao[3][5].
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ### Sample Code
 
@@ -788,6 +825,8 @@ class LocationActivity : AppCompatActivity(), LocationListener {
 
 Mẫu mã trên cho phép lập trình viên truy cập thông tin vị trí GPS trên cả hai nền tảng di động phổ biến hiện nay.
 
+</details>
+
 Citations:
 * [1] https://tapchi.toyota.com.vn/vi/tin-tuc/309/gps-la-gi
 * [2] https://didongviet.vn/dchannel/gps-la-gi/
@@ -807,6 +846,9 @@ Cảm biến nhiệt độ (Temperature Sensor) là thiết bị điện tử đ
 - **Cảm biến không tiếp xúc**: Sử dụng bức xạ hồng ngoại để đo nhiệt độ mà không cần tiếp xúc vật lý.
 
 Cảm biến nhiệt độ rất phổ biến trong các ứng dụng như hệ thống HVAC, giám sát môi trường, và trong các thiết bị điện tử thông minh[1][3][5].
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Sample Code
 
@@ -876,6 +918,8 @@ class MainActivity : AppCompatActivity() {
 
 Trong đoạn mã trên cho cả iOS và Android, chúng ta đã thiết lập để lấy dữ liệu từ cảm biến nhiệt độ và in ra giá trị nhiệt độ. Trên Android, chúng ta sử dụng `SensorManager` để quản lý cảm biến và lắng nghe sự thay đổi của nó. Trên iOS, chúng ta sử dụng `CoreMotion` để lấy thông tin từ cảm biến.
 
+</details>
+
 Citations:
 * [1] https://pgtech.com.vn/tin-bai-ky-thuat/cam-bien-nhiet-do-la-gi-cau-tao-nguyen-ly-hoat-dong-va-ung-dung
 * [2] https://developer.android.com/develop/sensors-and-location/sensors/sensors_overview?hl=vi
@@ -896,6 +940,9 @@ Cảm biến Gravity Sensor, hay còn gọi là G-Sensor, là một thiết bị
 - **Phát hiện va chạm**: G-Sensor có khả năng nhận diện các va chạm hoặc tác động mạnh, từ đó tự động lưu lại video hoặc dữ liệu quan trọng để bảo vệ thông tin trong trường hợp xảy ra sự cố[1][2].
 - **Điều khiển hệ thống**: Trong ô tô, cảm biến này có thể điều khiển việc bung túi khí, hệ thống treo và phanh, giúp tăng cường an toàn cho người lái và hành khách[2][4].
 - **Bảo vệ video**: Trong camera hành trình, G-Sensor giúp bảo vệ các đoạn video ghi lại sự cố bằng cách khóa chúng lại để không bị ghi đè khi bộ nhớ đầy[3][4].
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Sample Code
 
@@ -973,6 +1020,8 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
 
 Cảm biến G-Sensor đóng vai trò quan trọng trong việc bảo vệ an toàn cho người dùng và cung cấp dữ liệu cần thiết cho các ứng dụng công nghệ hiện đại.
 
+</details>
+
 Citations:
 * [1] https://chungauto.vn/cam-bien-g-sensor-tren-camera-hanh-trinh-1115.html
 * [2] https://katavina.com/tin-tuc-camera-hanh-trinh/cam-bien-gsensor-la-gi-co-chuc-nang-va-ung-dung-gi.html
@@ -1002,6 +1051,9 @@ Cảm biến vectơ xoay thường được sử dụng trong các ứng dụng 
 - Điều khiển game.
 - Thực tế ảo (VR).
 - Các thiết bị di động để theo dõi chuyển động và định hướng.
+
+<details>
+  <summary>Sample code iOS/Android</summary>
 
 ## Mẫu mã trên iOS (Swift)
 
@@ -1067,6 +1119,8 @@ class RotationVectorSensor(context: Context) {
 ```
 
 Hai đoạn mã trên cho thấy cách lấy dữ liệu từ cảm biến vectơ xoay trên các nền tảng iOS và Android, giúp phát triển các ứng dụng tương tác với chuyển động của thiết bị.
+
+</details>
 
 Citations:
 * [1] https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion?hl=vi
