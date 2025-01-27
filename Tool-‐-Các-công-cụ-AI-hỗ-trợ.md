@@ -2,6 +2,26 @@ Khi nhắc đến mô hình ngôn ngữ, trí tuệ nhân tạo, người VN s�
 
 Để sử dụng các công cụ AI hiệu quả, chúng ta cần xác định ưu nhược các công cụ AI. Dưới đây là các công cụ AI với từng mục đích sử dụng khác nhau.
 
+1. **ChatGPT**:  
+   - **Phù hợp cho**: Hỗ trợ nghiên cứu đa ngành, sáng tạo nội dung, giải thích thuật toán, hoặc học tập.  
+   - **Không phù hợp cho**: Tìm kiếm thông tin thời gian thực hoặc code chuyên sâu.
+
+2. **Perplexity.ai**:  
+   - **Phù hợp cho**: Tìm kiếm thông tin thời sự, nghiên cứu có trích dẫn, hoặc thu thập dữ liệu từ nhiều nguồn.  
+   - **Không phù hợp cho**: Các yêu cầu sáng tạo hoặc hội thoại tự nhiên.
+
+3. **Claude.ai**:  
+   - **Phù hợp cho**: Xử lý văn bản dài, phân tích dữ liệu lớn, hoặc tương tác ngữ cảnh phức tạp.  
+   - **Không phù hợp cho**: Sáng tạo nội dung hoặc hỗ trợ lập trình.
+
+4. **GitHub Copilot**:  
+   - **Phù hợp cho**: Hỗ trợ lập trình viên, đặc biệt trong việc viết code nhanh, tối ưu hóa thời gian và gợi ý cú pháp phức tạp.  
+   - **Không phù hợp cho**: Tìm kiếm dữ liệu nghiên cứu hoặc yêu cầu sáng tạo nội dung.
+
+---
+
+## Chi tiết
+
 ### 1. **ChatGPT**  
 **Ưu điểm (Pros):**
 - **Khả năng trả lời đa dạng**: ChatGPT cung cấp câu trả lời chi tiết và mạch lạc cho nhiều lĩnh vực, từ lập trình, học thuật, đến các câu hỏi sáng tạo.
@@ -62,20 +82,3 @@ Khi nhắc đến mô hình ngôn ngữ, trí tuệ nhân tạo, người VN s�
 
 ---
 
-### **So sánh ưu thế từng công cụ cho trường hợp cụ thể:**
-
-1. **ChatGPT**:  
-   - **Phù hợp cho**: Hỗ trợ nghiên cứu đa ngành, sáng tạo nội dung, giải thích thuật toán, hoặc học tập.  
-   - **Không phù hợp cho**: Tìm kiếm thông tin thời gian thực hoặc code chuyên sâu.
-
-2. **Perplexity.ai**:  
-   - **Phù hợp cho**: Tìm kiếm thông tin thời sự, nghiên cứu có trích dẫn, hoặc thu thập dữ liệu từ nhiều nguồn.  
-   - **Không phù hợp cho**: Các yêu cầu sáng tạo hoặc hội thoại tự nhiên.
-
-3. **Claude.ai**:  
-   - **Phù hợp cho**: Xử lý văn bản dài, phân tích dữ liệu lớn, hoặc tương tác ngữ cảnh phức tạp.  
-   - **Không phù hợp cho**: Sáng tạo nội dung hoặc hỗ trợ lập trình.
-
-4. **GitHub Copilot**:  
-   - **Phù hợp cho**: Hỗ trợ lập trình viên, đặc biệt trong việc viết code nhanh, tối ưu hóa thời gian và gợi ý cú pháp phức tạp.  
-   - **Không phù hợp cho**: Tìm kiếm dữ liệu nghiên cứu hoặc yêu cầu sáng tạo nội dung.
