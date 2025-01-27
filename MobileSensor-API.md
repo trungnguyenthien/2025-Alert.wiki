@@ -89,7 +89,7 @@ Các đoạn mã trên cho phép lập trình viên thu thập dữ liệu từ 
 </details>
 
 Citations:
-[* 1] https://happyphone.vn/tin-tuc-thong-so-ky-thuat/cam-bien-gia-toc-co-tac-dung-gi-tren-thiet-bi-oppo/
+* [1] https://happyphone.vn/tin-tuc-thong-so-ky-thuat/cam-bien-gia-toc-co-tac-dung-gi-tren-thiet-bi-oppo/
 * [2] https://vintechme.com/vi/chia-se/kien-thuc-kinh-nghiem/cam-bien-gia-toc-do-rung-dong-cau-tao-va-nguyen-ly-hoat-dong.html
 * [3] https://techmaster.vn/posts/33998/su-dung-cam-bien-gia-tocaccelerometers-va-cam-bien-con-quay-hoi-chuyen-gyroscopes
 * [4] https://didongmoi.com.vn/cam-bien-gia-toc-la-gi-cac-loai-cam-bien-gia-toc-va-ung-dung
