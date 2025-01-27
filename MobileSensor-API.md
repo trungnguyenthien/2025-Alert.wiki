@@ -6,6 +6,125 @@ Dưới đây là danh sách các loại cảm biến (sensor) mà cả **iOS** 
 - **Chức năng**: Đo gia tốc tuyến tính dọc theo 3 trục (x, y, z), dùng để phát hiện chuyển động và độ nghiêng.
 - **Ứng dụng**: Theo dõi bước đi, nhận diện động tác lắc thiết bị.
 
+Dưới đây là **sample code** sử dụng **Accelerometer** cho cả iOS (Swift) và Android (Kotlin):
+
+### **1. iOS (Swift)**
+Sử dụng framework `CoreMotion`.
+
+```swift
+import UIKit
+import CoreMotion
+
+class ViewController: UIViewController {
+    let motionManager = CMMotionManager()
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        // Kiểm tra nếu accelerometer có sẵn
+        if motionManager.isAccelerometerAvailable {
+            motionManager.accelerometerUpdateInterval = 0.1 // Cập nhật mỗi 0.1 giây
+            
+            motionManager.startAccelerometerUpdates(to: OperationQueue.main) { [weak self] data, error in
+                guard let data = data, error == nil else { return }
+                
+                // Lấy giá trị gia tốc (x, y, z)
+                let x = data.acceleration.x
+                let y = data.acceleration.y
+                let z = data.acceleration.z
+                
+                print("Accelerometer Data - x: \(x), y: \(y), z: \(z)")
+                
+                // Bạn có thể cập nhật giao diện tại đây
+                // self?.label.text = "x: \(x), y: \(y), z: \(z)"
+            }
+        } else {
+            print("Accelerometer không khả dụng.")
+        }
+    }
+}
+```
+
+---
+
+### **2. Android (Kotlin)**
+Sử dụng `SensorManager` và `SensorEventListener`.
+
+```kotlin
+import android.hardware.Sensor
+import android.hardware.SensorEvent
+import android.hardware.SensorEventListener
+import android.hardware.SensorManager
+import androidx.appcompat.app.AppCompatActivity
+import android.os.Bundle
+import android.widget.TextView
+
+class MainActivity : AppCompatActivity(), SensorEventListener {
+    private lateinit var sensorManager: SensorManager
+    private var accelerometer: Sensor? = null
+    private lateinit var textView: TextView
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        textView = findViewById(R.id.textView)
+
+        // Khởi tạo SensorManager và lấy accelerometer
+        sensorManager = getSystemService(SENSOR_SERVICE) as SensorManager
+        accelerometer = sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Đăng ký lắng nghe cảm biến
+        accelerometer?.also { acc ->
+            sensorManager.registerListener(this, acc, SensorManager.SENSOR_DELAY_NORMAL)
+        }
+    }
+
+    override fun onPause() {
+        super.onPause()
+        // Hủy đăng ký khi không cần lắng nghe
+        sensorManager.unregisterListener(this)
+    }
+
+    override fun onSensorChanged(event: SensorEvent?) {
+        if (event?.sensor?.type == Sensor.TYPE_ACCELEROMETER) {
+            val x = event.values[0] // Giá trị trục x
+            val y = event.values[1] // Giá trị trục y
+            val z = event.values[2] // Giá trị trục z
+            
+            textView.text = "Accelerometer Data - x: $x, y: $y, z: $z"
+            println("Accelerometer Data - x: $x, y: $y, z: $z")
+        }
+    }
+
+    override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {
+        // Không cần xử lý trong ví dụ này
+    }
+}
+```
+
+---
+
+### **Hướng dẫn cài đặt thêm**
+#### **iOS**:
+- Thêm `Privacy - Motion Usage Description` vào tệp `Info.plist` để giải thích lý do sử dụng cảm biến chuyển động.
+
+```xml
+<key>NSMotionUsageDescription</key>
+<string>Ứng dụng cần sử dụng Accelerometer để đo chuyển động.</string>
+```
+
+#### **Android**:
+- Đảm bảo rằng thiết bị của bạn có cảm biến Accelerometer.
+- Bạn không cần quyền đặc biệt để sử dụng Accelerometer trên Android.
+
+---
+
+Với code này, bạn có thể bắt đầu nhận dữ liệu gia tốc trên cả hai nền tảng! 🎉
+
 ---
 
 # **2. Con quay hồi chuyển (Gyroscope)**
