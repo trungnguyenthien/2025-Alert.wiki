@@ -100,10 +100,6 @@ Citations:
 ---
 
 # **2. Con quay hồi chuyển (Gyroscope)**
-Cảm biến con quay hồi chuyển (Gyroscope) là một thiết bị quan trọng trong nhiều ứng dụng công nghệ hiện đại. Dưới đây là giải thích về cảm biến này cùng với mã mẫu cho iOS và Android.
-
-## Giới thiệu về Gyroscope
-
 Cảm biến con quay hồi chuyển được sử dụng để **đo lường và duy trì định hướng** của một vật thể dựa trên nguyên tắc bảo toàn mô men động lượng. Khi thiết bị di động như smartphone hoặc tablet xoay, cảm biến này phát hiện sự thay đổi góc và gửi tín hiệu đến bộ xử lý để điều chỉnh hoạt động của thiết bị. Gyroscope thường được tích hợp với các cảm biến khác như gia tốc kế để cung cấp thông tin chính xác hơn về chuyển động và hướng[1][2][4].
 
 ### Ứng dụng của Gyroscope
