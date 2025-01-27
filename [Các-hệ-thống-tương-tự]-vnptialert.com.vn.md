@@ -25,11 +25,11 @@ VNPT iAlert là một nền tảng truyền tin và cảnh báo sự cố hiện
 VNPT iAlert không chỉ là một giải pháp an toàn tiên tiến mà còn là một công cụ hữu ích trong việc nâng cao khả năng phản ứng trước các tình huống khẩn cấp, bảo vệ tài sản và tính mạng của người dân.
 
 Citations:
-[1] https://vnptialert.com.vn/tong-quan-ve-nen-tang-truyen-tin-canh-bao-su-co/
-[2] https://vnpttphcm.com.vn/vnpt-ialert-giai-phap-canh-bao-su-co-dot-pha-ap-dung-cong-nghe-4-0
-[3] https://vinaphonehanoi.vnpt.vn/san-pham-dich-vu/thiet-bi-truyen-tin-canh-bao-su-co-vnpt-ialert-90
-[4] https://vnpt.com.vn/doanh-nghiep/san-pham-dich-vu/nen-tang-truyen-tin-canh-bao-su-co-vnpt-ialert/
-[5] https://vnptialert.com.vn
-[6] https://onesme.vn/enterprise/service/291/vnpt-ialert
-[7] https://onesme.vn/enterprise/service/291
-[8] https://vnpt.com.vn/doanh-nghiep/tin-tuc/phong-tranh-chay-no-an-toan-voi-nen-tang-truyen-tin-canh-bao-su-co-vnpt-ialert.html
+- [1] https://vnptialert.com.vn/tong-quan-ve-nen-tang-truyen-tin-canh-bao-su-co/
+- [2] https://vnpttphcm.com.vn/vnpt-ialert-giai-phap-canh-bao-su-co-dot-pha-ap-dung-cong-nghe-4-0
+- [3] https://vinaphonehanoi.vnpt.vn/san-pham-dich-vu/thiet-bi-truyen-tin-canh-bao-su-co-vnpt-ialert-90
+- [4] https://vnpt.com.vn/doanh-nghiep/san-pham-dich-vu/nen-tang-truyen-tin-canh-bao-su-co-vnpt-ialert/
+- [5] https://vnptialert.com.vn
+- [6] https://onesme.vn/enterprise/service/291/vnpt-ialert
+- [7] https://onesme.vn/enterprise/service/291
+- [8] https://vnpt.com.vn/doanh-nghiep/tin-tuc/phong-tranh-chay-no-an-toan-voi-nen-tang-truyen-tin-canh-bao-su-co-vnpt-ialert.html
